@@ -1,5 +1,34 @@
 public class Main {
     public static void main(String[] args) {
-        System.out.println("Hello world!");
+        Poll poll = Poll.builder()
+                .withPollName("Programming Survey")
+                .yesNoPollQuestion("Are you programmer?")
+                .oneVariantPollQuestion("How many years of programming experience do you have?")
+                .withAnswerVariant("0-1 years")
+                .withAnswerVariant("1-3 years")
+                .withAnswerVariant("3-5 years")
+                .withAnswerVariant("5+ years")
+                .and()
+                .oneVariantPollQuestion("What is your favorite programming language?")
+                .withAnswerVariant("Java")
+                .withAnswerVariant("Python")
+                .withAnswerVariant("C++")
+                .and()
+                .noAnswerPollQuestion("Do you like your job?")
+                .withMaxAnswer(1)
+                .withAnswerVariant("Who knows..")
+                .withAnswerVariant("Of course")
+                .and()
+                .pollQuestion("What are your strong qualities?")
+                .withMinAnswer(0)
+                .withMaxAnswer(5)
+                .withAnswerVariant("Leadership")
+                .withAnswerVariant("Teamwork")
+                .withAnswerVariant("Problem-solving")
+                .withAnswerVariant("Communication")
+                .withAnswerVariant("Creativity")
+                .and()
+                .build();
+        System.out.println(poll.toString());
     }
 }
