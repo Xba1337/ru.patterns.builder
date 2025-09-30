@@ -1,3 +1,5 @@
+package builder;
+
 import java.util.ArrayList;
 import java.util.List;
 
@@ -71,7 +73,7 @@ public class Poll {
 
     @Override
     public String toString() {
-        return "Poll{" +
+        return "builder.Poll{" +
                 "pollName='" + pollName + '\'' +
                 ", pollQuestionList=" + pollQuestionList +
                 '}';

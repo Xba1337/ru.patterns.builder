@@ -1,3 +1,7 @@
+package util;
+
+import builder.PollQuestion;
+
 import java.util.List;
 
 public class PollQuestionResponse {
