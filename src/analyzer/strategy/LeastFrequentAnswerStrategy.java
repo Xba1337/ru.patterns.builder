@@ -9,7 +9,6 @@ public class LeastFrequentAnswerStrategy implements AnalyzeStrategy {
 
     @Override
     public void makeAnalyze(List<QuestionStatistics> questionStatisticsList) {
-        System.out.println(("=").repeat(5) + "Least Frequent Analyze" + ("=").repeat(5));
         for (QuestionStatistics questionStatistics : questionStatisticsList) {
             System.out.printf("For question: %s", questionStatistics.getQuestionTitle());
             System.out.println();
@@ -32,6 +31,5 @@ public class LeastFrequentAnswerStrategy implements AnalyzeStrategy {
                 System.out.println("with the number of the votes : " + minVotes  + "\n");
             }
         }
-        System.out.println(("=").repeat(5) + "Least Frequent Analyze" + ("=").repeat(5) + "\n");
     }
 }

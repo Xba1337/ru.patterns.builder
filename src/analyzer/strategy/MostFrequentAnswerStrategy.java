@@ -9,7 +9,6 @@ public class MostFrequentAnswerStrategy implements AnalyzeStrategy{
 
     @Override
     public void makeAnalyze(List<QuestionStatistics> questionStatisticsList) {
-        System.out.println(("=").repeat(5) + "Most Frequent Analyze" + ("=").repeat(5));
         for (QuestionStatistics questionStatistics : questionStatisticsList) {
             System.out.printf("For question: %s", questionStatistics.getQuestionTitle());
             System.out.println();
@@ -32,6 +31,5 @@ public class MostFrequentAnswerStrategy implements AnalyzeStrategy{
                 System.out.println("With the number of votes : " + maxVotes  + "\n");
             }
         }
-        System.out.println(("=").repeat(5) + "Most Frequent Analyze" + ("=").repeat(5) + "\n");
     }
 }

@@ -1,8 +1,5 @@
 import analyzer.PollAnalyzer;
-import analyzer.strategy.AnalyzeStrategy;
-import analyzer.strategy.FullCountStrategy;
-import analyzer.strategy.LeastFrequentAnswerStrategy;
-import analyzer.strategy.MostFrequentAnswerStrategy;
+import analyzer.strategy.*;
 import util.PollFillingData;
 import util.PollFillingDataRandomizer;
 
@@ -18,7 +15,7 @@ public class Main {
         AnalyzeStrategy leastFrequentStrategy = new LeastFrequentAnswerStrategy();
         AnalyzeStrategy mostFrequentStrategy = new MostFrequentAnswerStrategy();
 
-        PollAnalyzer pollAnalyzer = new PollAnalyzer(fullCountStrategy);
+        PollAnalyzer pollAnalyzer = new PollAnalyzerProxy(new PollAnalyzer(fullCountStrategy));
         pollAnalyzer.analyzePoll(randomData);
 
         pollAnalyzer.changeAnalyzerStrategy(leastFrequentStrategy);

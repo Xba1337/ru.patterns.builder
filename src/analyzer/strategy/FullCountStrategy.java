@@ -9,7 +9,6 @@ public class FullCountStrategy implements AnalyzeStrategy {
 
     @Override
     public void makeAnalyze(List<QuestionStatistics> questionStatisticsList) {
-        System.out.println(("=").repeat(5) + "Full Count Analyze" + ("=").repeat(5));
         for (QuestionStatistics questionStatistics : questionStatisticsList) {
             System.out.printf("For question: %s", questionStatistics.getQuestionTitle());
             System.out.println();
@@ -21,6 +20,5 @@ public class FullCountStrategy implements AnalyzeStrategy {
                 System.out.println("Voted " + entry.getValue() + " out of " + numberOfVoted + "\n");
             }
         }
-        System.out.println(("=").repeat(5) + "Full Count Analyze" + ("=").repeat(5) + "\n");
     }
 }
